@@ -1,0 +1,1 @@
+SECRET_KEY = '46ZkvAJG3tWpetxdXucsy4B5hYlzCoNpuQq0ucCuSlg'

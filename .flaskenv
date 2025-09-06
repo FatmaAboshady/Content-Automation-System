@@ -1,0 +1,1 @@
+FLAsK_DEBUG=True

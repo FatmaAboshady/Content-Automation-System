@@ -1,0 +1,14 @@
+.venv/
+venv/
+
+*.pyc
+
+__pycache__/
+
+.vscode/
+
+.idea/
+
+.env
+
+.gitignore
